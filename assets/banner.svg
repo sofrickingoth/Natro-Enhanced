@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340">
+<title>Natro Enhanced</title>
+<rect width="1280" height="340" rx="10" fill="#0B0B0C"/>
+<text x="64" y="172" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="82" font-weight="700" letter-spacing="-2.5" fill="#F1F1F1">Natro Enhanced</text>
+<text x="68" y="226" font-family="Inter,'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="25" fill="#8C8C90">Badge farming and Spirit Bear quests for Bee Swarm</text>
+<g fill="none" stroke-width="7">
+<circle cx="790" cy="88" r="27" stroke="#242427"/>
+<path d="M790 61A27 27 0 0 1 803.0 111.7" stroke="#F1F1F1"/>
+<circle cx="872" cy="88" r="27" stroke="#242427"/>
+<path d="M872 61A27 27 0 0 1 885.0 64.3" stroke="#F1F1F1"/>
+<circle cx="954" cy="88" r="27" stroke="#242427"/>
+<path d="M954 61A27 27 0 0 1 980.2 94.7" stroke="#F1F1F1"/>
+<circle cx="1036" cy="88" r="27" stroke="#242427"/>
+<path d="M1036 61A27 27 0 1 1 1016.3 106.5" stroke="#F1F1F1"/>
+<circle cx="1118" cy="88" r="27" stroke="#242427"/>
+<path d="M1118 61A27 27 0 0 1 1135.2 67.2" stroke="#F1F1F1"/>
+<circle cx="1200" cy="88" r="27" stroke="#242427"/>
+<path d="M1200 61A27 27 0 0 1 1227.0 88.0" stroke="#F1F1F1"/>
+<circle cx="790" cy="170" r="27" stroke="#242427"/>
+<path d="M790 143A27 27 0 0 1 799.9 144.9" stroke="#F1F1F1"/>
+<circle cx="872" cy="170" r="27" stroke="#242427"/>
+<path d="M872 143A27 27 0 1 1 862.1 195.1" stroke="#F1F1F1"/>
+<circle cx="954" cy="170" r="27" stroke="#242427"/>
+<path d="M954 143A27 27 0 0 1 973.7 151.5" stroke="#F1F1F1"/>
+<circle cx="1036" cy="170" r="27" stroke="#242427"/>
+<path d="M1036 143A27 27 0 0 1 1061.1 160.1" stroke="#F1F1F1"/>
+<circle cx="1118" cy="170" r="27" stroke="#242427"/>
+<path d="M1118 143A27 27 0 0 1 1140.8 155.5" stroke="#F1F1F1"/>
+<circle cx="1200" cy="170" r="27" stroke="#242427"/>
+<path d="M1200 143A27 27 0 0 1 1218.5 150.3" stroke="#F1F1F1"/>
+<circle cx="790" cy="252" r="27" stroke="#F1F1F1"/>
+<circle cx="872" cy="252" r="27" stroke="#242427"/>
+<path d="M872 225A27 27 0 0 1 896.4 240.5" stroke="#F1F1F1"/>
+<circle cx="954" cy="252" r="27" stroke="#242427"/>
+<path d="M954 225A27 27 0 1 1 928.9 261.9" stroke="#F1F1F1"/>
+<circle cx="1036" cy="252" r="27" stroke="#242427"/>
+<path d="M1036 225A27 27 0 0 1 1062.2 258.7" stroke="#F1F1F1"/>
+<circle cx="1118" cy="252" r="27" stroke="#242427"/>
+<path d="M1118 225A27 27 0 0 1 1131.0 228.3" stroke="#F1F1F1"/>
+<circle cx="1200" cy="252" r="27" stroke="#242427"/>
+<path d="M1200 225A27 27 0 0 1 1224.4 240.5" stroke="#F1F1F1"/>
+</g>
+</svg>
